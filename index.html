@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div id="sectionmainhome">
+        <div class="bodym">
+            <header>
+
+                <div class="container">
+                    <h3> SHIVA KUMAR K</h3>
+                    <nav>
+                        <ul>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+
+            <section id="about">
+                <div>
+                    <div class="container">
+                        <h3 class="bold">About Me</h3>
+                        <p class="backm shadow">I’m a 19-year-old student at Geethanjali College of Engineering and Technology, where I'm diving deep into the world of programming. I’m skilled in HTML, CSS, C, and Java, and right now.I am passionately expanding my skills by learning Python, SQL, and JavaScript.<br>I am eager to apply my knowledge and passion for coding in a professional environment and contribute effectively to innovative software solutions.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="portfolio">
+                <div class="container">
+                    <div class="row">
+                        <h3 class="bold"> Recent Projects</h3>
+                        <div class="portfolio-grid">
+                            <div onclick="display('sectiondc')">
+                                <div class="portfolio-item shadow ">
+                                    <img class=" img-fluid" src="https://res.cloudinary.com/dc6bbkotk/image/upload/v1730349369/aidc_ydhnio.webp" alt="Project 1">
+                                    <h3>Diagnostic Center</h3>
+                                    <p>This project highlights the services of a diagnostic center and provides contact details</p>
+                                </div>
+                            </div>
+                            <div onclick="display('sectionbk')">
+                                <div class="portfolio-item shadow ">
+                                    <img class=" img-fluid" src="https://res.cloudinary.com/dc6bbkotk/image/upload/v1730459883/books_hxct1c.jpg" alt="Project 2">
+                                    <h3>Popular Books </h3>
+                                    <p>This project provides insights into world-renowned books, showcasing their impact.</p>
+                                </div>
+                            </div>
+                            <center>
+                                <div onclick="display('sectionflats')">
+                                    <div class="portfolio-item shadow">
+                                        <img class="img-fluid" src="https://res.cloudinary.com/dc6bbkotk/image/upload/v1730739945/flats_p6epki.jpg" alt="Project 3">
+                                        <h3>Flats</h3>
+                                        <p>The project provides key information such as location, rental price, and images for various flats.</p>
+                                    </div>
+                                </div>
+                            </center>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact">
+                <div>
+                    <h3 class="bold">Contact Me:</h3><br>
+                    <div class=" d-flex flex-column justify-content-center">
+                        <div>
+                            <p><svg xmlns="http://www.w3.org/2000/svg" class="pb-1" width="16" height="16" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
+                                </svg> call :</p>
+                            <a href="tel:+919885159865"> +91 9885159865</a>
+                        </div>
+                        <div>
+                            <p><svg xmlns="http://www.w3.org/2000/svg" class="pb-1" width="16" height="17" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+                                    <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z" />
+                                </svg> Mail :</p><a href="mailto:kudumulashiva@gmail.com">kudumulashiva@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <div class="footer">
+
+                    <p>&copy; 2024 Shiva Kumar K. All rights reserved.</p>
+
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+<div id="sectionbk">
+    <div>
+        <div class="bgc">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="bgc">
+                            <h1 class="bfont bookpad">Popular Book</h1>
+                            <div class="d-flex flex-column flex-md-row margin">
+                                <div>
+                                    <img class="img-fluid" src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/book-apj-img.png" alt="Wings of Fire">
+                                </div>
+                                <div class="bgc2">
+                                    <h1 class="font">Wings of Fire</h1>
+                                    <p class="font2">An Autobiography of Abdul Kalam</p>
+                                    <p>by Arun Tiwari</p>
+                                    <a href="#abdul" class="button">Read Now</a>
+                                </div>
+                            </div>
+                            <div class="margin">
+                                <h1 class="bfont">Recommended Books</h1>
+                                <div class="row">
+                                    <div class="col-12 col-md-6 mb-3">
+                                        <div class="d-flex flex-row section-image-left">
+                                            <div>
+                                                <img class="size1 img-fluid" src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/book-chetan-bhagat-img.png" alt="3 Mistakes of My Life">
+                                            </div>
+                                            <div class="bookpad">
+                                                <h1 class="bfont">3 Mistakes of My Life</h1>
+                                                <p class="bfont2">Indian author<br>by Chetan Bhagat</p>
+                                                <a href="#mistakes" class="button">Read Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-md-6 mb-3">
+                                        <div class="d-flex flex-row section-image-right">
+                                            <div>
+                                                <img class="size1 img-fluid" src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/harrypotter-img.png" alt="Harry Potter">
+                                            </div>
+                                            <div class="bookpad">
+                                                <h1 class="bfont">Harry Potter</h1>
+                                                <p class="bfont2">and the Sorcerer's Stone<br>by J.K. Rowling</p>
+                                                <a href="#harry" class="button">Read Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-md-6 mb-3">
+                                        <div class="d-flex flex-row section-image-left">
+                                            <div>
+                                                <img class="size1 padb img-fluid" src="https://m.media-amazon.com/images/I/71zHDXu1TaL._AC_UF1000,1000_QL80_.jpg" alt="The Alchemist">
+                                            </div>
+                                            <div class="bookpad">
+                                                <h1 class="bfont">The Alchemist</h1>
+                                                <p class="bfont2">by Paulo Coelho</p>
+                                                <a href="#alchemist" class="button">Read Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-md-6 mb-3">
+                                        <div class="d-flex flex-row section-image-right">
+                                            <div>
+                                                <img class="size1 padb img-fluid" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyppPY5nHS10fStSktav2mesypNT4SVRj4Q&s" alt="1984">
+                                            </div>
+                                            <div class="bookpad">
+                                                <h1 class="bfont">1984</h1>
+                                                <p class="bfont2">by George Orwell</p>
+                                                <a href="#1984" class="button">Read Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row bgc">
+                            <section id="abdul" class="bgc">
+                                <div class="row">
+                                    <div class=" col-12 col-md-6 order-1 order-md-1">
+                                        <img class="asize img-fluid" src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/book-apj-img.png" alt="Wings of Fire">
+                                    </div>
+                                    <div class="bookpad order-2  col-12 col-md-6 order-md-2 ">
+                                        <h1 class="afont">Wings of Fire</h1>
+                                        <p class="afont3">by Arun Tiwari</p>
+                                        <p class="afont2">Every common man who by his sheer grit and hard work achieves success should share his story with the rest for they may find inspiration and strength to go on, in his story. 'The Wings of Fire' is one such autobiography by visionary scientist Dr. APJ Abdul Kalam, who from very humble beginnings rose to be the President of India. The book is full of insights, personal moments and life experiences of Dr. Kalam. It gives us an understanding of his journey of success.</p>
+                                    </div>
+                                </div>
+                            </section>
+                            <section id="mistakes" class="bgc">
+                                <div class="row align-items-center">
+                                    <div class="col-12 col-md-6 order-1 order-md-2">
+                                        <img class="asize img-fluid" src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/book-chetan-bhagat-img.png" alt="3 Mistakes of My Life">
+                                    </div>
+                                    <div class="bookpad col-12 col-md-6 order-2 order-md-1">
+                                        <h1 class="afont">The 3 Mistakes of My Life</h1>
+                                        <p class="afont3">by Chetan Bhagat</p>
+                                        <p class="afont2">The 3 Mistakes of my life is the third novel written by eminent Indian author Chetan Bhagat. Based on cricket, business, and religion, the novel is set against the backdrop of the beautiful city Ahmedabad. Revolving around three young Indian boys Omi, Ishaan, and Govind, the book narrates how the three are trying their best to make ends meet in the city. Based on real events, the book starts with a dramatic twist, where Bhagat is reading an email sent by some young person, Govind.</p>
+                                    </div>
+                                </div>
+                            </section>
+                            <section id="harry" class="bgc">
+                                <div class="row align-items-center">
+                                    <div class="bookpad col-12 col-md-6 order-2 order-md-2">
+                                        <h1 class="afont">Harry Potter</h1>
+                                        <p class="afont3">by J.K. Rowling</p>
+                                        <p class="afont2">Harry Potter is a series of fantasy novels written by British author J.K. Rowling. The series revolves around the life of a young wizard, Harry Potter, and his friends Hermione Granger and Ron Weasley, all of whom are students at Hogwarts School of Witchcraft and Wizardry. The main story arc concerns Harry's struggle against Lord Voldemort, a dark wizard who aims to become immortal, overthrow the wizard governing body known as the Ministry of Magic, and subjugate all wizards and Muggles.</p>
+                                    </div>
+                                    <div class="col-12 col-md-6 order-1 order-md-1">
+                                        <img class="asize img-fluid" src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/harrypotter-img.png" alt="Harry Potter">
+                                    </div>
+                                </div>
+                            </section>
+                            <section id="alchemist" class="bgc">
+                                <div class="row align-items-center">
+                                    <div class="col-12 col-md-6 order-1 order-md-2">
+                                        <img class="asize padb img-fluid" src="https://m.media-amazon.com/images/I/71zHDXu1TaL._AC_UF1000,1000_QL80_.jpg" alt="The Alchemist">
+                                    </div>
+                                    <div class="bookpad col-12 col-md-6 order-2 order-md-1">
+                                        <h1 class="afont">The Alchemist</h1>
+                                        <p class="afont3">by Paulo Coelho</p>
+                                        <p class="afont2">The Alchemist is a novel by Brazilian author Paulo Coelho that tells the story of Santiago, a shepherd boy who dreams of discovering a treasure located near the Egyptian pyramids. As he journeys to fulfill his dream, he encounters various characters who guide him and teach him about the importance of following one's dreams, the interconnectedness of all things, and the value of personal legend.</p>
+                                    </div>
+                                </div>
+                            </section>
+                            <section id="1984" class="bgc">
+                                <div class="row align-items-center">
+                                    <div class="bookpad col-12 col-md-6 order-2 order-md-2">
+                                        <h1 class="afont">1984</h1>
+                                        <p class="afont3">by George Orwell</p>
+                                        <p class="afont2">1984 is a dystopian social science fiction novel and cautionary tale written by the English writer George Orwell. It was published in 1949 and is set in a totalitarian state where the Party, led by Big Brother, seeks to control every aspect of life. The story follows Winston Smith, who works at the Ministry of Truth, where he alters historical records to fit the Party's propaganda, and his quest for truth and freedom.</p>
+                                    </div>
+                                    <div class="col-12 col-md-6 order-1 order-md-1">
+                                        <img class="asize padb img-fluid" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyppPY5nHS10fStSktav2mesypNT4SVRj4Q&s" alt="1984">
+                                    </div>
+                                </div>
+                            </section>
+                            <button class="btn btn-primary" onclick="display('sectionmainhome')">back</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="sectionflats">
+    <div class="containerf">
+        <div class="row ">
+            <div class="bg-container  col-12 d-flex flex-column justify-content-end">
+                <div class="card ">
+                    <h1 class="headf">Sunrise Avenue</h1>
+                    <p class="paraf">Move to what moves you.</p>
+                    <center><a href="#flats" class="btn btn-primary butt">Book Flat</a>
+                </div>
+            </div>
+            <section id="flats">
+                <h3 class="headf">Sunrise Avenue</h3>
+                <div class="row">
+                    <div class="col-12 col-md-4">
+                        <a href="#details1" class="cardd shadow d-flex flex-row justify-content-start cards">
+                            <img class="img-fluid" src="https://assets.ccbp.in/frontend/static-website/flats-list-card1-img.png" alt="3BHK Flat">
+                            <div class="d-flex flex-column justify-content-start">
+                                <h3 class="card-head">3BHK Flat</h3>
+                                <p class="card-para">This is a fully furnished house with handmade furniture including luxury en-suite facilities. Its built-up area is about 1600 sq.ft. A spacious home for you to live in.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <a href="#details2" class="cardd shadow d-flex flex-row justify-content-start cards">
+                            <img src="https://assets.ccbp.in/frontend/static-website/flats-list-card2-img.png" class="imgf" alt="2BHK Flat">
+                            <div class="d-flex flex-column justify-content-start">
+                                <h3 class="card-head">2BHK Flat</h3>
+                                <p class="card-para">A minimalist house made for modern-day families. It is fully furnished with trending furniture. Its built-up area is about 1200 sq.ft.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <a href="#details3" class="cardd  shadow d-flex flex-row justify-content-start cards">
+                            <img src="https://assets.ccbp.in/frontend/static-website/flats-list-card3-img.png" class="imgf" alt="4BHK Flat">
+                            <div class="d-flex flex-column justify-content-start">
+                                <h3 class="card-head">4BHK Flat</h3>
+                                <p class="card-para">A contemporary home with more color and vibrancy. It is fully furnished with elegant furniture. Its built-up area is about 3600 sq.ft.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <section id="details1">
+                        <div class="row mrg">
+                            <div class=" col-12 col-md-6 ">
+                                <img class="img-fluid" src="https://assets.ccbp.in/frontend/static-website/flats-list-d1-img.png" class="img-o" alt="Flat Details">
+                            </div>
+                            <div class="  col-12 col-md-6">
+                                <h1 class="head-o">Rs 3000/-</h1>
+                                <div class="d-flex flex-row justify-content-start">
+                                    <img class="lsize" src="https://assets.ccbp.in/frontend/static-website/flats-list-location-icon-img.png" alt="Location Icon">
+                                    <p class="para-o">D/N 6-2, Food Street, Indore</p>
+                                </div>
+                                <h1 class="head-o">Description</h1>
+                                <p class="para-o">This is a fully furnished house with handmade furniture including luxury en-suite facilities. Its built-up area is about 1600 sq.ft. A spacious home for you to live in.</p>
+                                <div class="d-flex flex-row justify-content-center">
+                                    <a href="#flats" class="btn btn-primary butto">Back</a>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section id="details2">
+                        <div class="row mrg">
+                            <div class="col-12 col-md-6 order-1 order-md-2">
+                                <img class="img-fluid" src="https://assets.ccbp.in/frontend/static-website/flats-list-d2-img.png" class="img-o" alt="Flat Details">
+                            </div>
+                            <div class="col-12 col-md-6 order-2 order-md-1">
+                                <h1 class="head-o">Rs 2000/-</h1>
+                                <div class="d-flex flex-row justify-content-start">
+                                    <img class="lsize" src="https://assets.ccbp.in/frontend/static-website/flats-list-location-icon-img.png" alt="Location Icon">
+                                    <p class="para-o">D/N 6-2, Food Street, Indore</p>
+                                </div>
+                                <h1 class="head-o">Description</h1>
+                                <p class="para-o">A minimalist house made for modern-day families. It is fully furnished with trending furniture. Its built-up area is about 1200 sq.ft.</p>
+                                <div class="d-flex flex-row justify-content-center">
+                                    <a href="#flats" class="btn btn-primary butto">Back</a>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <secion id="details3">
+                        <div class="row">
+                            <div class="col-12 col-md-6 ">
+                                <img class="img-fluid" src="https://assets.ccbp.in/frontend/static-website/flats-list-d3-img.png" class="img-o" alt="Flat Details">
+                            </div>
+                            <div class="col-12 col-md-6 ">
+                                <h1 class="head-o">Rs 4000/-</h1>
+                                <div class="d-flex flex-row justify-content-start">
+                                    <img class="lsize" src="https://assets.ccbp.in/frontend/static-website/flats-list-location-icon-img.png" alt="Location Icon">
+                                    <p class="para-o">D/N 6-2, Food Street, Indore</p>
+                                </div>
+                                <h1 class="head-o">Description</h1>
+                                <p class="para-o">A contemporary home with more color and vibrancy. It is fully furnished with elegant furniture. Its built-up area is about 3600 sq.ft.</p>
+                                <div class="d-flex flex-row justify-content-center">
+                                    <a href="#flats" class="btn btn-primary butto">Back</a>
+                                </div>
+                            </div>
+                        </div>
+                    </secion>
+                </div>
+            </section>
+
+        </div>
+    </div>
+    <button class="btn btn-warning" onclick="display('sectionmainhome')">back to main page</button>
+</div>
+<div id="sectiondc">
+    <div>
+        <header class="header">
+            <h1>Welcome to Our Sai Ram Diagnostic Center</h1>
+            <nav>
+                <div id="carouselExampleIndicators" class="carousel slide mar" data-ride="carousel" data-interval="3000">
+                    <ol class="carousel-indicators">
+                        <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                    </ol>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://res.cloudinary.com/dww5qiwyd/image/upload/v1726484565/exterior_r3v69o.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://res.cloudinary.com/dww5qiwyd/image/upload/v1726484759/lab1_m0dq8k.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://res.cloudinary.com/dww5qiwyd/image/upload/v1726484906/lab2_tzqhe0.jpg" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Previous</span>
+                    </a>
+                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Next</span>
+                    </a>
+                </div>
+                <style>
+                    .carousel-item img {
+                        height: 300px;
+                        object-fit: cover;
+                    }
+                    @media (max-width: 576px) {
+                        .carousel-item img {
+                            height: 200px;
+                        }
+                    }
+                </style>
+
+
+                <p>We provide a wide range of diagnostic services, utilizing the latest technology and experienced professionals to ensure accurate and reliable results.</p>
+
+                <a href="#services" class="cta-btn">Learn More</a>
+            </nav>
+        </header>
+    </div>
+
+
+    <section class="contact-section">
+        <h2>Address</h2>
+
+        <P>Opp.Govt Hospital Kosgi.,<br>Dist:Narayanpet</P>
+        <p>Location:</p>
+        <a href="https://maps.app.goo.gl/BCN2e7NfwLFZRBEM9" target="_blank">https://maps.app.goo.gl/BCN2e7NfwLFZRBEM9</a>
+
+
+
+    </section>
+    <div>
+       
+        <section class="contact-section">
+            <h2>Contact Us</h2>
+            <p>Call Us:</p>
+            <a href="tel:+918505796561"> +91 8505796561<br></a>
+            <a href="tel:+9187890269555">+91 8790269555<br></a>
+            <p>Email Us:</p><a href="mailto:sairamlab.kosgi@gmail.com">sairamlab.kosgi@gmail.com</a>
+        </section>
+
+    </div>
+    <section id="services">
+        <section class="services-section">
+            <h2>Our Services</h2>
+            <div class="services">
+                <div class="service col-md-12">
+                    <h3 class="h">Lab Tests</h3>
+                    <style>
+                        body {
+                            font-family: Arial, sans-serif;
+                            margin: 20px;
+                            background-color: #f7f7f7;
+                        }
+
+                        .container {
+                            display: flex;
+                            flex-wrap: wrap;
+                            gap: 20px;
+                        }
+
+                        .test-card {
+                            background-color: white;
+                            border-radius: 8px;
+                            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+                            width: 220px;
+                            overflow: hidden;
+                            text-align: center;
+                            transition: transform 0.3s ease;
+                            margin: 20px;
+                            display: block;
+                            margin-left: auto;
+                            margin-right: auto;
+
+
+                        }
+
+                        .test-card img {
+                            width: 100%;
+                            height: 150px;
+                            object-fit: cover;
+                        }
+
+                        .test-card:hover {
+                            transform: scale(1.05);
+                        }
+
+                        .test-card h3 {
+                            font-size: 16px;
+                            padding: 10px;
+                        }
+
+                        .test-card p {
+                            font-size: 14px;
+                            color: #888;
+                            padding-bottom: 10px;
+                        }
+                    </style>
+                    </head>
+
+                    <body>
+
+
+
+                        <div class="container">
+                            <div class="row ">
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">1) CBP</h1>
+                                    <p>₹ 300</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">2) ESR</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">3) MP</h1>
+                                    <p>₹ 250</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">4) WIDAL</h1>
+                                    <p>₹ 150</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">5) S BILIRUBIN</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">6) DENGUE</h1>
+                                    <p>₹ 650</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">7) CRP</h1>
+                                    <p>₹ 350</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">8) ASO</h1>
+                                    <p>₹ 400</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">9) R.A FACTOR</h1>
+                                    <p>₹ 300</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">10) BLOOD GROUPING</h1>
+                                    <p>₹ 100</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">11) HIV</h1>
+                                    <p>₹ 400</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">12) HPSAG</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">13) VDRL</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">14) HCV</h1>
+                                    <p>₹ 600</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">15) RBS</h1>
+                                    <p>₹ 100</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">16) FBS/PLBS</h1>
+                                    <p>₹ 150</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">17) UREA</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">18) S CREATININE</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">19) URIC ACID</h1>
+                                    <p>₹ 350</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">20) AEC</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">21) CALCIUM</h1>
+                                    <p>₹ 250</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">22) LFT</h1>
+                                    <p>₹ 650</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">23) LIPID PROFILE</h1>
+                                    <p>₹ 650</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">24) S/E</h1>
+                                    <p>₹ 600</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">25) RFT</h1>
+                                    <p>₹ 600</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">26) ANC</h1>
+                                    <p>₹ 1200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">27) SURGICAL PROFILE</h1>
+                                    <p>₹ 1600</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">28) FEVER PROFILE</h1>
+                                    <p>₹ 900</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">29) HBA1C</h1>
+                                    <p>₹ 700</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">30) TFT</h1>
+                                    <p>₹ 650</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">31) TSH</h1>
+                                    <p>₹ 500</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">32) MONTAX</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">33) BT/CT</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">34) SEMAN ANALYSE</h1>
+                                    <p>₹ 500</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">35) STOOL EXAMINATION</h1>
+                                    <p>₹ 500</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">36) CUE</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">37) URINE CULTURE</h1>
+                                    <p>₹ 1000</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">38) BLOOD CULTURE</h1>
+                                    <p>₹ 1000</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">39) UPT</h1>
+                                    <p>₹ 150</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">40) DHT</h1>
+                                    <p>₹ 200</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">41) AMP</h1>
+                                    <p>₹ 350</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">42) AMH</h1>
+                                    <p>₹ 1500</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">43) MMP</h1>
+                                    <p>₹ 600</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">44) PFA</h1>
+                                    <p>₹ 250</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">45) VITAMIN D</h1>
+                                    <p>₹ 1500</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">46) VITAMIN B12</h1>
+                                    <p>₹ 750</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">47) NPT</h1>
+                                    <p>₹ 300</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">48) THYROID PROFILE</h1>
+                                    <p>₹ 700</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">49) HBA1C</h1>
+                                    <p>₹ 700</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">50) CT</h1>
+                                    <p>₹ 1000</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">51) SODIUM</h1>
+                                    <p>₹ 300</p>
+                                </div>
+
+                                <div class="test-card col-md-4 col-sm-12 col-12">
+                                    <h1 class="head">52) POTASSIUM</h1>
+                                    <p>₹ 300</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </body>
+
+                </div>
+
+                <div class="service col-md-12">
+                    <img class="size" src="https://res.cloudinary.com/dww5qiwyd/image/upload/v1726486375/lady_bxsdeu.jpg">
+                    <h3>Diagnostic Testing</h3>
+                    <p>A wide range of lab tests to ensure accurate health monitoring and diagnosis.</p>
+                </div>
+             
+                <div class="service col-md-12">
+                    <img class="size" src="https://res.cloudinary.com/dww5qiwyd/image/upload/v1726486460/pcc_opqhvu.jpg " alt="Patient-Centered Care Icon">
+                    <h3>Patient-Centered Care</h3>
+                    <p>We provide a personalized approach to every patient, ensuring support at every step.</p>
+                </div>
+            </div>
+        </section>
+        <button class="btn btn-primary" onclick="display('sectionmainhome')">back</button>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2024 Sai Ram Diagnostic Center. All rights reserved.</p>
+    </footer>
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</div>
